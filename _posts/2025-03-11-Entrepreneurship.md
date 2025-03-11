@@ -1,5 +1,15 @@
 ## Entrepreneurship in Data Science
 
-- Sentence 1
-- Sentence 2
-- Sentence 3
+- Data Engineering
+Cloud, Big Data, Distributed Computing
+
+- Data Analytics
+Statistics
+Machine Learning / Deep Learning
+Data Visualisation
+  
+- Data Entrepreneurship
+Digital Strategy
+Business Models
+Marketing
+Finance
