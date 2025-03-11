@@ -1,15 +1,15 @@
 ## Entrepreneurship in Data Science
 
-- Data Engineering
-Cloud, Big Data, Distributed Computing
+1. Data Engineering
+- Cloud, Big Data, Distributed Computing
 
-- Data Analytics
-Statistics
-Machine Learning / Deep Learning
-Data Visualisation
+2. Data Analytics
+- Statistics
+- Machine Learning / Deep Learning
+- Data Visualisation
   
-- Data Entrepreneurship
-Digital Strategy
-Business Models
-Marketing
-Finance
+3. Data Entrepreneurship
+- Digital Strategy
+- Business Models
+- Marketing
+- Finance
