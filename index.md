@@ -107,13 +107,13 @@ These are planned independent projects. Completed analyses and validated results
 ## Technical & analytical capabilities
 {: #skills }
 
-| Area | Skills and tools |
-| --- | --- |
-| Data & BI | SQL, BigQuery, Tableau, Looker Studio, Excel, Google Sheets, reporting automation |
-| Digital measurement | GA4, Google Search Console, Google Tag Manager, SEO/ASO analytics |
-| Commercial analysis | Marketplace performance, seller adoption, monetisation, segmentation, KPI monitoring and variance analysis |
-| Business execution | Problem scoping, requirements gathering, prioritisation, executive reporting and stakeholder communication |
-| Additional tools | Power BI (working knowledge); Python and Google Apps Script (AI-assisted automation) |
+<dl class="portfolio-skills">
+  <div class="skill-row"><dt>Data &amp; BI</dt><dd>SQL, BigQuery, Tableau, Looker Studio, Excel, Google Sheets, reporting automation</dd></div>
+  <div class="skill-row"><dt>Digital measurement</dt><dd>GA4, Google Search Console, Google Tag Manager, SEO/ASO analytics</dd></div>
+  <div class="skill-row"><dt>Commercial analysis</dt><dd>Marketplace performance, seller adoption, monetisation, segmentation, KPI monitoring and variance analysis</dd></div>
+  <div class="skill-row"><dt>Business execution</dt><dd>Problem scoping, requirements gathering, prioritisation, executive reporting and stakeholder communication</dd></div>
+  <div class="skill-row"><dt>Additional tools</dt><dd>Power BI (working knowledge); Python and Google Apps Script (AI-assisted automation)</dd></div>
+</dl>
 
 ## Education & academic research
 {: #education }

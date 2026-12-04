@@ -28,3 +28,12 @@ table td, table th { overflow-wrap: anywhere; }
 .site-footer { padding: 1.2rem 0; }
 .portfolio-grid .portfolio-card > :last-child { margin-bottom: 0; }
 @media (max-width: 600px) { .portfolio-tagline { font-size: .98rem; } .site-title { font-size: 1.1rem; line-height: 1.4; padding: .9rem 0; white-space: normal; } .portfolio-nav { gap: .4rem 1rem; } }
+
+/* Skills remain easy to scan on both wide and narrow screens. */
+.portfolio-skills { margin: 0 0 1.5rem; border: 1px solid #d7e0e2; border-radius: 8px; overflow: hidden; }
+.skill-row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 3fr); gap: 1rem; padding: .8rem 1rem; align-items: start; }
+.skill-row + .skill-row { border-top: 1px solid #d7e0e2; }
+.skill-row:nth-child(odd) { background: #f6f9fa; }
+.skill-row dt { font-weight: 600; color: #28454d; }
+.skill-row dd { margin: 0; min-width: 0; overflow-wrap: break-word; }
+@media (max-width: 600px) { .skill-row { grid-template-columns: minmax(0, 1fr); gap: .2rem; padding: .8rem; } }
