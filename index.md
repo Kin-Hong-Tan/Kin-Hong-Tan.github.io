@@ -7,7 +7,7 @@ title: Portfolio
 
 # Analytics & Business Insights
 
-**Business Intelligence & Commercial Analytics | Marketing & Customer Insights | Decision Support**
+<p class="portfolio-tagline"><strong>Business Intelligence &amp; Commercial Analytics · Marketing &amp; Customer Insights · Decision Support</strong></p>
 
 I connect business performance data to decisions through SQL-based analysis, business intelligence, performance diagnosis and reliable reporting. My background spans marketplace analytics, digital marketing and operational analytics, supported by a Master's in Data Science.
 
@@ -103,8 +103,6 @@ Customer lifecycle, retention cohorts, independent SQL, BI and validated predict
 </div>
 
 These are planned independent projects. Completed analyses and validated results have not yet been published.
-
-**Additional design concept:** BI KPI Mart / Executive Dashboard — a proposed SQL-based metric layer for revenue, conversion, retention and data quality reporting. Implementation is not yet published.
 
 ## Technical & analytical capabilities
 {: #skills }

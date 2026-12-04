@@ -19,3 +19,12 @@ h3 { font-size: 1.2rem; margin-top: 1.2rem; }
 table { width: 100%; table-layout: auto; }
 table td, table th { overflow-wrap: anywhere; }
 @media (max-width: 600px) { .portfolio-hero { padding-top: .4rem; } .portfolio-card { padding: .85rem; } table td, table th { padding: .5rem; } }
+
+/* Keep the homepage free of redundant blog-era chrome. */
+.portfolio-tagline { font-size: 1.05rem; color: #28454d; line-height: 1.55; }
+.portfolio-hero a:focus-visible, .portfolio-nav a:focus-visible, .site-footer a:focus-visible { outline: 2px solid #175c68; outline-offset: 3px; }
+.portfolio-nav a { padding: .3rem 0; }
+.site-footer .footer-links { display: flex; flex-wrap: wrap; gap: 1rem; margin: 0; }
+.site-footer { padding: 1.2rem 0; }
+.portfolio-grid .portfolio-card > :last-child { margin-bottom: 0; }
+@media (max-width: 600px) { .portfolio-tagline { font-size: .98rem; } .site-title { font-size: 1.1rem; line-height: 1.4; padding: .9rem 0; white-space: normal; } .portfolio-nav { gap: .4rem 1rem; } }

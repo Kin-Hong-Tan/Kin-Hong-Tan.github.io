@@ -4,7 +4,6 @@ description: "Business intelligence, commercial analytics, marketing and custome
 
 # Email / Social media user names used by the minima theme:
 # All of these are optional and can be removed or commented out
-email: "khtan47@outlook.com"
 github_username: "Kin-Hong-Tan"
 linkedin_username: "kin-hong-tan"
 #facebook_username: username
@@ -32,4 +31,3 @@ titles_from_headings:
   collections: true
 
 
-header_pages: []
