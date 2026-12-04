@@ -1,45 +1,21 @@
-hr {
-  margin-top: 30px;
-  margin-bottom: 20px;
-}
-
-/* Post navigation links */
-.post_navi {
-  display: flex;
-}
-
-.post_navi-label {
-  font-size: 0.8em;
-  opacity: 0.5;
-}
-
-.post_navi .post_navi-item {
-  padding: 0 2.2em;
-  width: 50%;
-  position: relative;
-  color: inherit !important;
-}
-
-.post_navi .nav_prev {
-  text-align: left;
-}
-
-.post_navi .nav_next {
-  text-align: right;
-}
-
-.post_navi .nav_prev .post_navi-arrow {
-  left: 0;
-}
-
-.post_navi .nav_next .post_navi-arrow {
-  right: 0;
-}
-
-.post_navi .post_navi-arrow {
-  position: absolute;
-  top: 50%;
-  transform: translateY(-50%);
-  font-size: 2.5em;
-  opacity: 0.3;
-}
+/* Portfolio-specific styling; works with the Minima layout. */
+.wrapper { max-width: 960px; }
+.site-title { font-size: 1.25rem; font-weight: 600; letter-spacing: -0.02em; }
+.portfolio-hero { padding: 1.7rem 0 1rem; }
+.portfolio-hero h1 { font-size: clamp(2rem, 5vw, 3.1rem); letter-spacing: -0.04em; line-height: 1.1; margin-bottom: 1rem; }
+.portfolio-hero p { max-width: 74ch; }
+.portfolio-button, .portfolio-button-secondary { display: inline-block; margin: .2rem .6rem .2rem 0; padding: .6rem .95rem; border-radius: 6px; font-weight: 600; text-decoration: none; }
+.portfolio-button, .portfolio-button:visited { background: #175c68; color: #fff; border: 1px solid #175c68; }
+.portfolio-button-secondary, .portfolio-button-secondary:visited { border: 1px solid #175c68; color: #175c68; }
+.portfolio-nav { display: flex; flex-wrap: wrap; gap: .65rem 1.3rem; padding: .9rem 0; border-top: 1px solid #ddd; border-bottom: 1px solid #ddd; margin-bottom: 2rem; }
+.portfolio-nav a { font-weight: 600; font-size: .92rem; }
+h2 { margin-top: 2.2rem; padding-bottom: .5rem; border-bottom: 1px solid #ddd; }
+h3 { font-size: 1.2rem; margin-top: 1.2rem; }
+.portfolio-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 235px), 1fr)); gap: 1rem; margin-bottom: 1rem; }
+.portfolio-card { border: 1px solid #d7e0e2; border-radius: 8px; padding: 1rem; background: #f6f9fa; min-width: 0; }
+.portfolio-card h3 { margin-top: .3rem; line-height: 1.35; }
+.project-card { border-top: 3px solid #175c68; }
+.project-status { font-size: .8rem; color: #405b63; font-weight: 600; }
+table { width: 100%; table-layout: auto; }
+table td, table th { overflow-wrap: anywhere; }
+@media (max-width: 600px) { .portfolio-hero { padding-top: .4rem; } .portfolio-card { padding: .85rem; } table td, table th { padding: .5rem; } }
